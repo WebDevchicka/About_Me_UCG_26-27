@@ -7,7 +7,7 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f6f9;
+  background-color: #731da8;
   color: #333;
   display: flex;
   justify-content: center;
@@ -52,7 +52,7 @@ body {
 
 .section {
   flex: 1; /* Gives equal width to all three sections */
-  background-color: #eef2f7;
+  background-color: #4D0135;
   padding: 25px;
   border-radius: 8px;
   border: 1px solid #dcdfe6;

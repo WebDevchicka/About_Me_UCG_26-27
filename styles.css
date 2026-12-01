@@ -76,6 +76,10 @@ body {
   background-color: #204652;
 }
 
+button{
+  margin-top: 30px;
+}
+
 /* Responsive collapse for small screens */
 @media (max-width: 768px) {
   .sections-grid {

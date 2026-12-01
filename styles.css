@@ -86,7 +86,7 @@ button{
   background-position: center;  /* Centers the image */
   background-repeat: no-repeat; /* Prevents tiling */
   background-color: #005e59;      
-  color: #005e59;
+  color: #000000;
 }
 
 /* Responsive collapse for small screens */
